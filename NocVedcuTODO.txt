@@ -1,0 +1,6 @@
+1. Po zapnutí hry zobrazit menu a potom jen možnost hrát (žádné nové hra/pokraèovat).
+2. Odebrat dialogy/lore hry.
+3. Vybalancovat inventáø pro levely.
+4. Alt Ctrl Shift F/1/2/3 pro pøepínání levelù.
+HOTOVO 5. Na klávesu pøidat zobrazení ovládání.
+HOTOVO 6. Na klávesu pøidat zmìnu poèasí.

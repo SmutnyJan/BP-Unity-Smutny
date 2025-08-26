@@ -18,6 +18,7 @@ public class PlayerPlatformerMovementController : MonoBehaviour
     public BuildingMenuController BuildingMenuController;
     public PlayerEffectsController PlayerEffectsController;
     public Canvas SeasonInfoCanvas;
+    public Canvas ControlsCanvas;
     public Animator Animator;
     public GameObject PlayerRig;
 
@@ -56,6 +57,16 @@ public class PlayerPlatformerMovementController : MonoBehaviour
     private void OnDisplaySeasonInfo()
     {
         SeasonInfoCanvas.enabled = !SeasonInfoCanvas.enabled;
+    }
+
+    private void OnDisplayControls()
+    {
+        ControlsCanvas.enabled = !ControlsCanvas.enabled;
+    }
+
+    private void OnChangeSeason()
+    {
+        SeasonsManager.Instance.NextSeason();
     }
 
     private void OnJump()

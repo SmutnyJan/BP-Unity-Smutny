@@ -44,7 +44,7 @@ public class SettingsMenuController : MonoBehaviour
         SaveLoadManager.Instance.Settings.IsShowingFPS = IsFPSShowToggle.isOn;
         SaveLoadManager.Instance.Settings.Microphone = MicrophoneUIController.SelectedMicrophone;
 
-        MicrophoneManager.Instance.ChangeActiveMicrophone(MicrophoneUIController.SelectedMicrophone);
+        //MicrophoneManager.Instance.ChangeActiveMicrophone(MicrophoneUIController.SelectedMicrophone);
 
         SaveLoadManager.Instance.Save(SaveLoadManager.SaveType.Settings);
 

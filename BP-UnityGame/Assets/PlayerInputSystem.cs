@@ -116,18 +116,27 @@ public partial class @PlayerInputSystem: IInputActionCollection2, IDisposable
                     ""initialStateCheck"": false
                 },
                 {
-                    ""name"": ""DisplayInventory"",
+                    ""name"": ""UseItem"",
                     ""type"": ""Button"",
-                    ""id"": ""793e6511-a843-47a1-a8a0-bd0b74ee463a"",
+                    ""id"": ""5facb04f-14b2-4441-85c7-e6cc8ea79e1a"",
                     ""expectedControlType"": """",
                     ""processors"": """",
                     ""interactions"": """",
                     ""initialStateCheck"": false
                 },
                 {
-                    ""name"": ""UseItem"",
+                    ""name"": ""ChangeSeason"",
                     ""type"": ""Button"",
-                    ""id"": ""5facb04f-14b2-4441-85c7-e6cc8ea79e1a"",
+                    ""id"": ""47f7e86d-afdb-4c01-94cf-4d1955c853be"",
+                    ""expectedControlType"": """",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": false
+                },
+                {
+                    ""name"": ""DisplayInventory"",
+                    ""type"": ""Button"",
+                    ""id"": ""793e6511-a843-47a1-a8a0-bd0b74ee463a"",
                     ""expectedControlType"": """",
                     ""processors"": """",
                     ""interactions"": """",
@@ -146,6 +155,15 @@ public partial class @PlayerInputSystem: IInputActionCollection2, IDisposable
                     ""name"": ""DisplaySeasonInfo"",
                     ""type"": ""Button"",
                     ""id"": ""3ea8cf15-ef2d-4af6-b5d2-d29d548139f6"",
+                    ""expectedControlType"": """",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": false
+                },
+                {
+                    ""name"": ""DisplayControls"",
+                    ""type"": ""Button"",
+                    ""id"": ""06ff93cd-184f-44f9-b789-95a482f1ac5a"",
                     ""expectedControlType"": """",
                     ""processors"": """",
                     ""interactions"": """",
@@ -233,7 +251,18 @@ public partial class @PlayerInputSystem: IInputActionCollection2, IDisposable
                 {
                     ""name"": """",
                     ""id"": ""18fbf5bc-f7b2-43c4-bedc-1d914b962300"",
-                    ""path"": ""<Keyboard>/q"",
+                    ""path"": ""<Keyboard>/x"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""DisplaySeasonInfo"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""88895ed8-1a20-4554-905f-a24e264fb5e7"",
+                    ""path"": ""<Keyboard>/n"",
                     ""interactions"": """",
                     ""processors"": """",
                     ""groups"": """",
@@ -245,6 +274,17 @@ public partial class @PlayerInputSystem: IInputActionCollection2, IDisposable
                     ""name"": """",
                     ""id"": ""9ab30a14-7341-4029-903f-8e2d6eb567a2"",
                     ""path"": ""<Keyboard>/tab"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""DisplayInventory"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""b4441159-3215-41b2-a931-8de247b94f37"",
+                    ""path"": ""<Keyboard>/m"",
                     ""interactions"": """",
                     ""processors"": """",
                     ""groups"": """",
@@ -315,6 +355,61 @@ public partial class @PlayerInputSystem: IInputActionCollection2, IDisposable
                     ""processors"": """",
                     ""groups"": """",
                     ""action"": ""UseItem"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""4c5278b3-7e9b-4a65-b958-598e22fca1a3"",
+                    ""path"": ""<Keyboard>/0"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""UseItem"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""2ab5424f-3c0f-44b1-840e-5891cb9da5dd"",
+                    ""path"": ""<Keyboard>/r"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""ChangeSeason"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""51723e9a-d998-4c5e-bf7b-723e161b3ba5"",
+                    ""path"": ""<Keyboard>/b"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""ChangeSeason"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""e1eae1c6-8fae-429f-b44c-61736ef347dd"",
+                    ""path"": ""<Keyboard>/c"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""DisplayControls"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""3f1c5c55-cfad-40ed-a72d-772c302e0ac0"",
+                    ""path"": ""<Keyboard>/i"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""DisplayControls"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": false
                 }
@@ -498,10 +593,12 @@ public partial class @PlayerInputSystem: IInputActionCollection2, IDisposable
         m_PlayerPlatformer_Horizontal = m_PlayerPlatformer.FindAction("Horizontal", throwIfNotFound: true);
         m_PlayerPlatformer_Jump = m_PlayerPlatformer.FindAction("Jump", throwIfNotFound: true);
         m_PlayerPlatformer_Down = m_PlayerPlatformer.FindAction("Down", throwIfNotFound: true);
-        m_PlayerPlatformer_DisplayInventory = m_PlayerPlatformer.FindAction("DisplayInventory", throwIfNotFound: true);
         m_PlayerPlatformer_UseItem = m_PlayerPlatformer.FindAction("UseItem", throwIfNotFound: true);
+        m_PlayerPlatformer_ChangeSeason = m_PlayerPlatformer.FindAction("ChangeSeason", throwIfNotFound: true);
+        m_PlayerPlatformer_DisplayInventory = m_PlayerPlatformer.FindAction("DisplayInventory", throwIfNotFound: true);
         m_PlayerPlatformer_DisplayMenu = m_PlayerPlatformer.FindAction("DisplayMenu", throwIfNotFound: true);
         m_PlayerPlatformer_DisplaySeasonInfo = m_PlayerPlatformer.FindAction("DisplaySeasonInfo", throwIfNotFound: true);
+        m_PlayerPlatformer_DisplayControls = m_PlayerPlatformer.FindAction("DisplayControls", throwIfNotFound: true);
         // PlayerLobby
         m_PlayerLobby = asset.FindActionMap("PlayerLobby", throwIfNotFound: true);
         m_PlayerLobby_Movement = m_PlayerLobby.FindAction("Movement", throwIfNotFound: true);
@@ -624,10 +721,12 @@ public partial class @PlayerInputSystem: IInputActionCollection2, IDisposable
     private readonly InputAction m_PlayerPlatformer_Horizontal;
     private readonly InputAction m_PlayerPlatformer_Jump;
     private readonly InputAction m_PlayerPlatformer_Down;
-    private readonly InputAction m_PlayerPlatformer_DisplayInventory;
     private readonly InputAction m_PlayerPlatformer_UseItem;
+    private readonly InputAction m_PlayerPlatformer_ChangeSeason;
+    private readonly InputAction m_PlayerPlatformer_DisplayInventory;
     private readonly InputAction m_PlayerPlatformer_DisplayMenu;
     private readonly InputAction m_PlayerPlatformer_DisplaySeasonInfo;
+    private readonly InputAction m_PlayerPlatformer_DisplayControls;
     public struct PlayerPlatformerActions
     {
         private @PlayerInputSystem m_Wrapper;
@@ -635,10 +734,12 @@ public partial class @PlayerInputSystem: IInputActionCollection2, IDisposable
         public InputAction @Horizontal => m_Wrapper.m_PlayerPlatformer_Horizontal;
         public InputAction @Jump => m_Wrapper.m_PlayerPlatformer_Jump;
         public InputAction @Down => m_Wrapper.m_PlayerPlatformer_Down;
-        public InputAction @DisplayInventory => m_Wrapper.m_PlayerPlatformer_DisplayInventory;
         public InputAction @UseItem => m_Wrapper.m_PlayerPlatformer_UseItem;
+        public InputAction @ChangeSeason => m_Wrapper.m_PlayerPlatformer_ChangeSeason;
+        public InputAction @DisplayInventory => m_Wrapper.m_PlayerPlatformer_DisplayInventory;
         public InputAction @DisplayMenu => m_Wrapper.m_PlayerPlatformer_DisplayMenu;
         public InputAction @DisplaySeasonInfo => m_Wrapper.m_PlayerPlatformer_DisplaySeasonInfo;
+        public InputAction @DisplayControls => m_Wrapper.m_PlayerPlatformer_DisplayControls;
         public InputActionMap Get() { return m_Wrapper.m_PlayerPlatformer; }
         public void Enable() { Get().Enable(); }
         public void Disable() { Get().Disable(); }
@@ -657,18 +758,24 @@ public partial class @PlayerInputSystem: IInputActionCollection2, IDisposable
             @Down.started += instance.OnDown;
             @Down.performed += instance.OnDown;
             @Down.canceled += instance.OnDown;
-            @DisplayInventory.started += instance.OnDisplayInventory;
-            @DisplayInventory.performed += instance.OnDisplayInventory;
-            @DisplayInventory.canceled += instance.OnDisplayInventory;
             @UseItem.started += instance.OnUseItem;
             @UseItem.performed += instance.OnUseItem;
             @UseItem.canceled += instance.OnUseItem;
+            @ChangeSeason.started += instance.OnChangeSeason;
+            @ChangeSeason.performed += instance.OnChangeSeason;
+            @ChangeSeason.canceled += instance.OnChangeSeason;
+            @DisplayInventory.started += instance.OnDisplayInventory;
+            @DisplayInventory.performed += instance.OnDisplayInventory;
+            @DisplayInventory.canceled += instance.OnDisplayInventory;
             @DisplayMenu.started += instance.OnDisplayMenu;
             @DisplayMenu.performed += instance.OnDisplayMenu;
             @DisplayMenu.canceled += instance.OnDisplayMenu;
             @DisplaySeasonInfo.started += instance.OnDisplaySeasonInfo;
             @DisplaySeasonInfo.performed += instance.OnDisplaySeasonInfo;
             @DisplaySeasonInfo.canceled += instance.OnDisplaySeasonInfo;
+            @DisplayControls.started += instance.OnDisplayControls;
+            @DisplayControls.performed += instance.OnDisplayControls;
+            @DisplayControls.canceled += instance.OnDisplayControls;
         }
 
         private void UnregisterCallbacks(IPlayerPlatformerActions instance)
@@ -682,18 +789,24 @@ public partial class @PlayerInputSystem: IInputActionCollection2, IDisposable
             @Down.started -= instance.OnDown;
             @Down.performed -= instance.OnDown;
             @Down.canceled -= instance.OnDown;
-            @DisplayInventory.started -= instance.OnDisplayInventory;
-            @DisplayInventory.performed -= instance.OnDisplayInventory;
-            @DisplayInventory.canceled -= instance.OnDisplayInventory;
             @UseItem.started -= instance.OnUseItem;
             @UseItem.performed -= instance.OnUseItem;
             @UseItem.canceled -= instance.OnUseItem;
+            @ChangeSeason.started -= instance.OnChangeSeason;
+            @ChangeSeason.performed -= instance.OnChangeSeason;
+            @ChangeSeason.canceled -= instance.OnChangeSeason;
+            @DisplayInventory.started -= instance.OnDisplayInventory;
+            @DisplayInventory.performed -= instance.OnDisplayInventory;
+            @DisplayInventory.canceled -= instance.OnDisplayInventory;
             @DisplayMenu.started -= instance.OnDisplayMenu;
             @DisplayMenu.performed -= instance.OnDisplayMenu;
             @DisplayMenu.canceled -= instance.OnDisplayMenu;
             @DisplaySeasonInfo.started -= instance.OnDisplaySeasonInfo;
             @DisplaySeasonInfo.performed -= instance.OnDisplaySeasonInfo;
             @DisplaySeasonInfo.canceled -= instance.OnDisplaySeasonInfo;
+            @DisplayControls.started -= instance.OnDisplayControls;
+            @DisplayControls.performed -= instance.OnDisplayControls;
+            @DisplayControls.canceled -= instance.OnDisplayControls;
         }
 
         public void RemoveCallbacks(IPlayerPlatformerActions instance)
@@ -782,10 +895,12 @@ public partial class @PlayerInputSystem: IInputActionCollection2, IDisposable
         void OnHorizontal(InputAction.CallbackContext context);
         void OnJump(InputAction.CallbackContext context);
         void OnDown(InputAction.CallbackContext context);
-        void OnDisplayInventory(InputAction.CallbackContext context);
         void OnUseItem(InputAction.CallbackContext context);
+        void OnChangeSeason(InputAction.CallbackContext context);
+        void OnDisplayInventory(InputAction.CallbackContext context);
         void OnDisplayMenu(InputAction.CallbackContext context);
         void OnDisplaySeasonInfo(InputAction.CallbackContext context);
+        void OnDisplayControls(InputAction.CallbackContext context);
     }
     public interface IPlayerLobbyActions
     {

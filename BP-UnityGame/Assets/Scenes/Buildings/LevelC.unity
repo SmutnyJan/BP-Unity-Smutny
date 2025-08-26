@@ -1100,7 +1100,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   SetGameStateAfterFinish: 5
-  LoadSceneAfterFinish: 5
+  LoadSceneAfterFinish: 13
   Player: {fileID: 1007517836}
   StartSpawningPoint: {fileID: 2116658102}
   DeathPointLevel: {fileID: 1637376241}

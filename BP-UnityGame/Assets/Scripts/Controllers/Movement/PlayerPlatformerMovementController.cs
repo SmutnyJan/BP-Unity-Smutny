@@ -51,7 +51,7 @@ public class PlayerPlatformerMovementController : MonoBehaviour
 
     private void OnDisplayMenu()
     {
-        BuildingMenuController.ToggleMenu();
+        //BuildingMenuController.ToggleMenu();
     }
 
     private void OnDisplaySeasonInfo()
@@ -62,6 +62,24 @@ public class PlayerPlatformerMovementController : MonoBehaviour
     private void OnDisplayControls()
     {
         ControlsCanvas.enabled = !ControlsCanvas.enabled;
+    }
+
+    private void OnSwitchToLevelG()
+    {
+        SaveLoadManager.Instance.ResetToDefaults(SaveLoadManager.SaveType.Progress);
+        SceneLoaderManager.Instance.LoadScene(SceneLoaderManager.ActiveScene.LevelG);
+    }
+
+    private void OnSwitchToLevelC()
+    {
+        SaveLoadManager.Instance.ResetToDefaults(SaveLoadManager.SaveType.Progress);
+        SceneLoaderManager.Instance.LoadScene(SceneLoaderManager.ActiveScene.LevelC);
+    }
+
+    private void OnSwitchToLevelA()
+    {
+        SaveLoadManager.Instance.ResetToDefaults(SaveLoadManager.SaveType.Progress);
+        SceneLoaderManager.Instance.LoadScene(SceneLoaderManager.ActiveScene.LevelA);
     }
 
     private void OnChangeSeason()

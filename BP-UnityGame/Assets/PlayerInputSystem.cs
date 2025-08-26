@@ -168,6 +168,33 @@ public partial class @PlayerInputSystem: IInputActionCollection2, IDisposable
                     ""processors"": """",
                     ""interactions"": """",
                     ""initialStateCheck"": false
+                },
+                {
+                    ""name"": ""SwitchToLevelG"",
+                    ""type"": ""Button"",
+                    ""id"": ""8b246996-2e9d-4bf4-881f-51599449245c"",
+                    ""expectedControlType"": """",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": false
+                },
+                {
+                    ""name"": ""SwitchToLevelC"",
+                    ""type"": ""Button"",
+                    ""id"": ""f498f2b0-ba09-4594-8de2-a9e019868f4d"",
+                    ""expectedControlType"": """",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": false
+                },
+                {
+                    ""name"": ""SwitchToLevelA"",
+                    ""type"": ""Button"",
+                    ""id"": ""6ff65c8d-a15b-4530-965d-791d82109c4c"",
+                    ""expectedControlType"": """",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": false
                 }
             ],
             ""bindings"": [
@@ -412,6 +439,138 @@ public partial class @PlayerInputSystem: IInputActionCollection2, IDisposable
                     ""action"": ""DisplayControls"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": ""Two Modifiers"",
+                    ""id"": ""b4159122-852d-4b75-8e98-15829e33ded0"",
+                    ""path"": ""TwoModifiers"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""SwitchToLevelG"",
+                    ""isComposite"": true,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": ""modifier1"",
+                    ""id"": ""49dd03c3-4351-42eb-a06e-1128ba0143be"",
+                    ""path"": ""<Keyboard>/f1"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""SwitchToLevelG"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": true
+                },
+                {
+                    ""name"": ""modifier2"",
+                    ""id"": ""3ddf6024-e281-4de9-a00b-6802cee3ab27"",
+                    ""path"": ""<Keyboard>/leftShift"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""SwitchToLevelG"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": true
+                },
+                {
+                    ""name"": ""binding"",
+                    ""id"": ""fb3624b9-cc8c-45e0-9983-cab5aa1b31ce"",
+                    ""path"": ""<Keyboard>/leftCtrl"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""SwitchToLevelG"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": true
+                },
+                {
+                    ""name"": ""Two Modifiers"",
+                    ""id"": ""9f122e49-2e62-4943-b219-7f24ca381629"",
+                    ""path"": ""TwoModifiers"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""SwitchToLevelC"",
+                    ""isComposite"": true,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": ""modifier1"",
+                    ""id"": ""648b8b62-9822-4710-8cf5-d8d41d6274b2"",
+                    ""path"": ""<Keyboard>/f2"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""SwitchToLevelC"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": true
+                },
+                {
+                    ""name"": ""modifier2"",
+                    ""id"": ""f5e7fff6-de6b-460a-ab5d-d383a58d38d6"",
+                    ""path"": ""<Keyboard>/leftShift"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""SwitchToLevelC"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": true
+                },
+                {
+                    ""name"": ""binding"",
+                    ""id"": ""dc7135b6-9318-4934-b52b-2ebe5f50db56"",
+                    ""path"": ""<Keyboard>/leftCtrl"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""SwitchToLevelC"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": true
+                },
+                {
+                    ""name"": ""Two Modifiers"",
+                    ""id"": ""6ef4b163-fdfe-44ed-b0e2-e85d6aa4d22c"",
+                    ""path"": ""TwoModifiers"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""SwitchToLevelA"",
+                    ""isComposite"": true,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": ""modifier1"",
+                    ""id"": ""ea7aa351-ad95-47b5-897c-8b2f1686a01c"",
+                    ""path"": ""<Keyboard>/f3"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""SwitchToLevelA"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": true
+                },
+                {
+                    ""name"": ""modifier2"",
+                    ""id"": ""267aca4c-8346-4521-a529-f9be131d7907"",
+                    ""path"": ""<Keyboard>/leftShift"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""SwitchToLevelA"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": true
+                },
+                {
+                    ""name"": ""binding"",
+                    ""id"": ""da9f7fcb-8e6e-4b3d-afb8-07ad42b58b72"",
+                    ""path"": ""<Keyboard>/leftCtrl"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""SwitchToLevelA"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": true
                 }
             ]
         },
@@ -599,6 +758,9 @@ public partial class @PlayerInputSystem: IInputActionCollection2, IDisposable
         m_PlayerPlatformer_DisplayMenu = m_PlayerPlatformer.FindAction("DisplayMenu", throwIfNotFound: true);
         m_PlayerPlatformer_DisplaySeasonInfo = m_PlayerPlatformer.FindAction("DisplaySeasonInfo", throwIfNotFound: true);
         m_PlayerPlatformer_DisplayControls = m_PlayerPlatformer.FindAction("DisplayControls", throwIfNotFound: true);
+        m_PlayerPlatformer_SwitchToLevelG = m_PlayerPlatformer.FindAction("SwitchToLevelG", throwIfNotFound: true);
+        m_PlayerPlatformer_SwitchToLevelC = m_PlayerPlatformer.FindAction("SwitchToLevelC", throwIfNotFound: true);
+        m_PlayerPlatformer_SwitchToLevelA = m_PlayerPlatformer.FindAction("SwitchToLevelA", throwIfNotFound: true);
         // PlayerLobby
         m_PlayerLobby = asset.FindActionMap("PlayerLobby", throwIfNotFound: true);
         m_PlayerLobby_Movement = m_PlayerLobby.FindAction("Movement", throwIfNotFound: true);
@@ -727,6 +889,9 @@ public partial class @PlayerInputSystem: IInputActionCollection2, IDisposable
     private readonly InputAction m_PlayerPlatformer_DisplayMenu;
     private readonly InputAction m_PlayerPlatformer_DisplaySeasonInfo;
     private readonly InputAction m_PlayerPlatformer_DisplayControls;
+    private readonly InputAction m_PlayerPlatformer_SwitchToLevelG;
+    private readonly InputAction m_PlayerPlatformer_SwitchToLevelC;
+    private readonly InputAction m_PlayerPlatformer_SwitchToLevelA;
     public struct PlayerPlatformerActions
     {
         private @PlayerInputSystem m_Wrapper;
@@ -740,6 +905,9 @@ public partial class @PlayerInputSystem: IInputActionCollection2, IDisposable
         public InputAction @DisplayMenu => m_Wrapper.m_PlayerPlatformer_DisplayMenu;
         public InputAction @DisplaySeasonInfo => m_Wrapper.m_PlayerPlatformer_DisplaySeasonInfo;
         public InputAction @DisplayControls => m_Wrapper.m_PlayerPlatformer_DisplayControls;
+        public InputAction @SwitchToLevelG => m_Wrapper.m_PlayerPlatformer_SwitchToLevelG;
+        public InputAction @SwitchToLevelC => m_Wrapper.m_PlayerPlatformer_SwitchToLevelC;
+        public InputAction @SwitchToLevelA => m_Wrapper.m_PlayerPlatformer_SwitchToLevelA;
         public InputActionMap Get() { return m_Wrapper.m_PlayerPlatformer; }
         public void Enable() { Get().Enable(); }
         public void Disable() { Get().Disable(); }
@@ -776,6 +944,15 @@ public partial class @PlayerInputSystem: IInputActionCollection2, IDisposable
             @DisplayControls.started += instance.OnDisplayControls;
             @DisplayControls.performed += instance.OnDisplayControls;
             @DisplayControls.canceled += instance.OnDisplayControls;
+            @SwitchToLevelG.started += instance.OnSwitchToLevelG;
+            @SwitchToLevelG.performed += instance.OnSwitchToLevelG;
+            @SwitchToLevelG.canceled += instance.OnSwitchToLevelG;
+            @SwitchToLevelC.started += instance.OnSwitchToLevelC;
+            @SwitchToLevelC.performed += instance.OnSwitchToLevelC;
+            @SwitchToLevelC.canceled += instance.OnSwitchToLevelC;
+            @SwitchToLevelA.started += instance.OnSwitchToLevelA;
+            @SwitchToLevelA.performed += instance.OnSwitchToLevelA;
+            @SwitchToLevelA.canceled += instance.OnSwitchToLevelA;
         }
 
         private void UnregisterCallbacks(IPlayerPlatformerActions instance)
@@ -807,6 +984,15 @@ public partial class @PlayerInputSystem: IInputActionCollection2, IDisposable
             @DisplayControls.started -= instance.OnDisplayControls;
             @DisplayControls.performed -= instance.OnDisplayControls;
             @DisplayControls.canceled -= instance.OnDisplayControls;
+            @SwitchToLevelG.started -= instance.OnSwitchToLevelG;
+            @SwitchToLevelG.performed -= instance.OnSwitchToLevelG;
+            @SwitchToLevelG.canceled -= instance.OnSwitchToLevelG;
+            @SwitchToLevelC.started -= instance.OnSwitchToLevelC;
+            @SwitchToLevelC.performed -= instance.OnSwitchToLevelC;
+            @SwitchToLevelC.canceled -= instance.OnSwitchToLevelC;
+            @SwitchToLevelA.started -= instance.OnSwitchToLevelA;
+            @SwitchToLevelA.performed -= instance.OnSwitchToLevelA;
+            @SwitchToLevelA.canceled -= instance.OnSwitchToLevelA;
         }
 
         public void RemoveCallbacks(IPlayerPlatformerActions instance)
@@ -901,6 +1087,9 @@ public partial class @PlayerInputSystem: IInputActionCollection2, IDisposable
         void OnDisplayMenu(InputAction.CallbackContext context);
         void OnDisplaySeasonInfo(InputAction.CallbackContext context);
         void OnDisplayControls(InputAction.CallbackContext context);
+        void OnSwitchToLevelG(InputAction.CallbackContext context);
+        void OnSwitchToLevelC(InputAction.CallbackContext context);
+        void OnSwitchToLevelA(InputAction.CallbackContext context);
     }
     public interface IPlayerLobbyActions
     {

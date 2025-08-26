@@ -153,12 +153,12 @@ public class SaveLoadManager : MonoBehaviour
                     Money = UnityEngine.Random.Range(0, 100),
                     Items = new List<ItemAmount>()
                     {
-                        new() { ItemType = ItemType.Pencil, Amount = 5},
-                        new() { ItemType = ItemType.Pearl, Amount = 1},
-                        new() { ItemType = ItemType.Hourglass, Amount = 1},
-                        new() { ItemType = ItemType.Boots, Amount = 2},
-                        new() { ItemType = ItemType.JumpCoil, Amount = 2},
-                        new() { ItemType = ItemType.Binoculars, Amount = 2},
+                        new() { ItemType = ItemType.Pencil, Amount = 25},
+                        new() { ItemType = ItemType.Pearl, Amount = 10},
+                        new() { ItemType = ItemType.Hourglass, Amount = 5},
+                        new() { ItemType = ItemType.Boots, Amount = 10},
+                        new() { ItemType = ItemType.JumpCoil, Amount = 10},
+                        new() { ItemType = ItemType.Binoculars, Amount = 10},
 
                     },
                     LevelConfig = new LevelProgress()

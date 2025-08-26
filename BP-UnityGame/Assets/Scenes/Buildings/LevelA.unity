@@ -2874,7 +2874,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   SetGameStateAfterFinish: 6
-  LoadSceneAfterFinish: 14
+  LoadSceneAfterFinish: 11
   Player: {fileID: 73892986}
   StartSpawningPoint: {fileID: 77085893}
   DeathPointLevel: {fileID: 23991926}
@@ -3259,6 +3259,10 @@ PrefabInstance:
     - target: {fileID: 1814049967985168825, guid: 8384d4db2911d044eb2d545a9cfd188c, type: 3}
       propertyPath: m_Name
       value: Tips Panel
+      objectReference: {fileID: 0}
+    - target: {fileID: 1814049967985168825, guid: 8384d4db2911d044eb2d545a9cfd188c, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3023421055548736200, guid: 8384d4db2911d044eb2d545a9cfd188c, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target

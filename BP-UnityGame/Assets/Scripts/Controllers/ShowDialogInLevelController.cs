@@ -18,7 +18,7 @@ public class ShowDialogInLevelController : MonoBehaviour
     {
         if (Messages.Any() && collision.gameObject.tag == "Player" && !HasBeenTriggered)
         {
-            TipsController.Instance.ShowMessages(Messages);
+            //TipsController.Instance.ShowMessages(Messages);
             HasBeenTriggered = true;
         }
     }

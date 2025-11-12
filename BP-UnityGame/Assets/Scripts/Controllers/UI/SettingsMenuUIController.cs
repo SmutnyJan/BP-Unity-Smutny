@@ -10,8 +10,6 @@ public class SettingsMenuController : MonoBehaviour
     public Toggle VSyncToggle;
     public Button SaveButton;
     public Button BackButton;
-    public MicrophoneUIController MicrophoneUIController;
-
 
     void Start()
     {
@@ -20,8 +18,6 @@ public class SettingsMenuController : MonoBehaviour
         IsFullScreenToggle.isOn = SaveLoadManager.Instance.Settings.IsFullScreen;
         IsFPSShowToggle.isOn = SaveLoadManager.Instance.Settings.IsShowingFPS;
         VSyncToggle.isOn = SaveLoadManager.Instance.Settings.VSync;
-
-
     }
 
     public void OnBackButtonPressed()
@@ -42,9 +38,6 @@ public class SettingsMenuController : MonoBehaviour
         SaveLoadManager.Instance.Settings.IsFullScreen = IsFullScreenToggle.isOn;
         SaveLoadManager.Instance.Settings.VSync = VSyncToggle.isOn;
         SaveLoadManager.Instance.Settings.IsShowingFPS = IsFPSShowToggle.isOn;
-        SaveLoadManager.Instance.Settings.Microphone = MicrophoneUIController.SelectedMicrophone;
-
-        MicrophoneManager.Instance.ChangeActiveMicrophone(MicrophoneUIController.SelectedMicrophone);
 
         SaveLoadManager.Instance.Save(SaveLoadManager.SaveType.Settings);
 
@@ -53,7 +46,6 @@ public class SettingsMenuController : MonoBehaviour
     public void OnSFXVolumeSliderChanged()
     {
         AudioManager.Instance.SFXVolume = SFXVolumeSlider.value;
-
     }
 
     public void OnMusicVolumeSliderChanged()
@@ -84,5 +76,4 @@ public class SettingsMenuController : MonoBehaviour
     {
         QualitySettings.vSyncCount = VSyncToggle.isOn ? 1 : 0;
     }
-
 }

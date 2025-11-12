@@ -141,8 +141,7 @@ public class SaveLoadManager : MonoBehaviour
                     MusicVolume = AudioManager.Instance.MusicVolume,
                     IsFullScreen = Screen.fullScreen,
                     IsShowingFPS = false,
-                    VSync = false,
-                    Microphone = ""
+                    VSync = false
                 };
                 break;
             case SaveType.Progress:
@@ -220,7 +219,6 @@ public class MainMenuSettings
     public bool IsFullScreen;
     public bool IsShowingFPS;
     public bool VSync;
-    public string Microphone;
 }
 
 public class Progress

@@ -38,7 +38,7 @@ public class SeasonsManager : MonoBehaviour
     void Start()
     {
         CurrentSeason = Season.Spring;
-        MicrophoneManager.Instance.OnLoudNoiseDetected += NextSeason;
+        //MicrophoneManager.Instance.OnLoudNoiseDetected += NextSeason;
     }
 
     private void StartSeasonChange()
@@ -141,11 +141,4 @@ public class SeasonsManager : MonoBehaviour
 
         }
     }
-
-    private void OnDestroy()
-    {
-        MicrophoneManager.Instance.OnLoudNoiseDetected -= NextSeason;
-
-    }
-
 }

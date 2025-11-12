@@ -128,6 +128,15 @@
                     "processors": "",
                     "interactions": "",
                     "initialStateCheck": false
+                },
+                {
+                    "name": "ChangeSeason",
+                    "type": "Button",
+                    "id": "bcc92718-2629-4b53-bcd7-50da3881533a",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
                 }
             ],
             "bindings": [
@@ -211,11 +220,22 @@
                 {
                     "name": "",
                     "id": "18fbf5bc-f7b2-43c4-bedc-1d914b962300",
-                    "path": "<Keyboard>/q",
+                    "path": "<Keyboard>/leftShift",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
                     "action": "DisplaySeasonInfo",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "30ca7e26-04ed-40cf-8b6a-d85612012ba1",
+                    "path": "<Keyboard>/q",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "ChangeSeason",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },

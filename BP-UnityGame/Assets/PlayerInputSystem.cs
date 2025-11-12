@@ -150,6 +150,15 @@ public partial class @PlayerInputSystem: IInputActionCollection2, IDisposable
                     ""processors"": """",
                     ""interactions"": """",
                     ""initialStateCheck"": false
+                },
+                {
+                    ""name"": ""ChangeSeason"",
+                    ""type"": ""Button"",
+                    ""id"": ""bcc92718-2629-4b53-bcd7-50da3881533a"",
+                    ""expectedControlType"": """",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": false
                 }
             ],
             ""bindings"": [
@@ -233,11 +242,22 @@ public partial class @PlayerInputSystem: IInputActionCollection2, IDisposable
                 {
                     ""name"": """",
                     ""id"": ""18fbf5bc-f7b2-43c4-bedc-1d914b962300"",
-                    ""path"": ""<Keyboard>/q"",
+                    ""path"": ""<Keyboard>/leftShift"",
                     ""interactions"": """",
                     ""processors"": """",
                     ""groups"": """",
                     ""action"": ""DisplaySeasonInfo"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""30ca7e26-04ed-40cf-8b6a-d85612012ba1"",
+                    ""path"": ""<Keyboard>/q"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""ChangeSeason"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": false
                 },
@@ -502,6 +522,7 @@ public partial class @PlayerInputSystem: IInputActionCollection2, IDisposable
         m_PlayerPlatformer_UseItem = m_PlayerPlatformer.FindAction("UseItem", throwIfNotFound: true);
         m_PlayerPlatformer_DisplayMenu = m_PlayerPlatformer.FindAction("DisplayMenu", throwIfNotFound: true);
         m_PlayerPlatformer_DisplaySeasonInfo = m_PlayerPlatformer.FindAction("DisplaySeasonInfo", throwIfNotFound: true);
+        m_PlayerPlatformer_ChangeSeason = m_PlayerPlatformer.FindAction("ChangeSeason", throwIfNotFound: true);
         // PlayerLobby
         m_PlayerLobby = asset.FindActionMap("PlayerLobby", throwIfNotFound: true);
         m_PlayerLobby_Movement = m_PlayerLobby.FindAction("Movement", throwIfNotFound: true);
@@ -628,6 +649,7 @@ public partial class @PlayerInputSystem: IInputActionCollection2, IDisposable
     private readonly InputAction m_PlayerPlatformer_UseItem;
     private readonly InputAction m_PlayerPlatformer_DisplayMenu;
     private readonly InputAction m_PlayerPlatformer_DisplaySeasonInfo;
+    private readonly InputAction m_PlayerPlatformer_ChangeSeason;
     public struct PlayerPlatformerActions
     {
         private @PlayerInputSystem m_Wrapper;
@@ -639,6 +661,7 @@ public partial class @PlayerInputSystem: IInputActionCollection2, IDisposable
         public InputAction @UseItem => m_Wrapper.m_PlayerPlatformer_UseItem;
         public InputAction @DisplayMenu => m_Wrapper.m_PlayerPlatformer_DisplayMenu;
         public InputAction @DisplaySeasonInfo => m_Wrapper.m_PlayerPlatformer_DisplaySeasonInfo;
+        public InputAction @ChangeSeason => m_Wrapper.m_PlayerPlatformer_ChangeSeason;
         public InputActionMap Get() { return m_Wrapper.m_PlayerPlatformer; }
         public void Enable() { Get().Enable(); }
         public void Disable() { Get().Disable(); }
@@ -669,6 +692,9 @@ public partial class @PlayerInputSystem: IInputActionCollection2, IDisposable
             @DisplaySeasonInfo.started += instance.OnDisplaySeasonInfo;
             @DisplaySeasonInfo.performed += instance.OnDisplaySeasonInfo;
             @DisplaySeasonInfo.canceled += instance.OnDisplaySeasonInfo;
+            @ChangeSeason.started += instance.OnChangeSeason;
+            @ChangeSeason.performed += instance.OnChangeSeason;
+            @ChangeSeason.canceled += instance.OnChangeSeason;
         }
 
         private void UnregisterCallbacks(IPlayerPlatformerActions instance)
@@ -694,6 +720,9 @@ public partial class @PlayerInputSystem: IInputActionCollection2, IDisposable
             @DisplaySeasonInfo.started -= instance.OnDisplaySeasonInfo;
             @DisplaySeasonInfo.performed -= instance.OnDisplaySeasonInfo;
             @DisplaySeasonInfo.canceled -= instance.OnDisplaySeasonInfo;
+            @ChangeSeason.started -= instance.OnChangeSeason;
+            @ChangeSeason.performed -= instance.OnChangeSeason;
+            @ChangeSeason.canceled -= instance.OnChangeSeason;
         }
 
         public void RemoveCallbacks(IPlayerPlatformerActions instance)
@@ -786,6 +815,7 @@ public partial class @PlayerInputSystem: IInputActionCollection2, IDisposable
         void OnUseItem(InputAction.CallbackContext context);
         void OnDisplayMenu(InputAction.CallbackContext context);
         void OnDisplaySeasonInfo(InputAction.CallbackContext context);
+        void OnChangeSeason(InputAction.CallbackContext context);
     }
     public interface IPlayerLobbyActions
     {

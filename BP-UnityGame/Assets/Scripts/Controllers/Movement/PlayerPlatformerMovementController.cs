@@ -1,7 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
-using UnityEngine.UIElements;
 
 public class PlayerPlatformerMovementController : MonoBehaviour
 {
@@ -56,6 +55,11 @@ public class PlayerPlatformerMovementController : MonoBehaviour
     private void OnDisplaySeasonInfo()
     {
         SeasonInfoCanvas.enabled = !SeasonInfoCanvas.enabled;
+    }
+
+    private void OnChangeSeason()
+    {
+        SeasonsManager.Instance.NextSeason();
     }
 
     private void OnJump()

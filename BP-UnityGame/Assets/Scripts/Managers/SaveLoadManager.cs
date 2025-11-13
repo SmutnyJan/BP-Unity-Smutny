@@ -19,9 +19,6 @@ public class SaveLoadManager : MonoBehaviour
     private const string _settingsFileName = "settings.json";
     private const string _progressFileName = "progress.json";
 
-
-
-
     public enum SaveType
     {
         Settings,
@@ -48,7 +45,6 @@ public class SaveLoadManager : MonoBehaviour
         {
             Instance = this;
             Instance.Settings = null;
-            OnSettingsLoaded += OnSettingsLoadedLocal;
 
             Load(SaveType.Settings);
             Load(SaveType.Progress);
@@ -60,11 +56,9 @@ public class SaveLoadManager : MonoBehaviour
         }
     }
 
-
     void Start()
     {
         AudioManager.Instance.UpdateAudioSettings(Settings);
-        FPSDisplayController.Instance.UpdateFPSText(Settings);
 
         string cpu = SystemInfo.processorType;
         int cpuCores = SystemInfo.processorCount;
@@ -112,10 +106,8 @@ public class SaveLoadManager : MonoBehaviour
 
     }
 
-
     public void Save(SaveType saveType)
     {
-
         string json = "";
         switch (saveType)
         {
@@ -139,9 +131,6 @@ public class SaveLoadManager : MonoBehaviour
                 {
                     SFXVolume = AudioManager.Instance.SFXVolume,
                     MusicVolume = AudioManager.Instance.MusicVolume,
-                    IsFullScreen = Screen.fullScreen,
-                    IsShowingFPS = false,
-                    VSync = false
                 };
                 break;
             case SaveType.Progress:
@@ -165,7 +154,6 @@ public class SaveLoadManager : MonoBehaviour
                 break;
         }
     }
-
     private string GetSettingsFilePath(SaveType saveType)
     {
         switch (saveType)
@@ -191,34 +179,12 @@ public class SaveLoadManager : MonoBehaviour
                 break;
         }
     }
-
-    private void OnSettingsLoadedLocal(MainMenuSettings settings)
-    {
-        QualitySettings.vSyncCount = settings.VSync ? 1 : 0;
-
-        if (settings.IsFullScreen)
-        {
-            int width = Display.main.systemWidth;
-            int height = Display.main.systemHeight;
-
-            Screen.SetResolution(width, height, FullScreenMode.FullScreenWindow);
-        }
-        else
-        {
-            Screen.SetResolution(1280, 720, FullScreenMode.Windowed);
-        }
-    }
 }
-
-
 
 public class MainMenuSettings
 {
     public float SFXVolume;
     public float MusicVolume;
-    public bool IsFullScreen;
-    public bool IsShowingFPS;
-    public bool VSync;
 }
 
 public class Progress
@@ -229,7 +195,6 @@ public class Progress
     public List<ItemAmount> Items;
     public LevelProgress LevelConfig;
 }
-
 
 [System.Serializable]
 public class ItemAmount
@@ -247,5 +212,4 @@ public class LevelProgress
     public List<int> PlanesDestroyedIndexes;
     public List<ItemAmount> ItemsRevert;
     public int MoneyRevert;
-
 }

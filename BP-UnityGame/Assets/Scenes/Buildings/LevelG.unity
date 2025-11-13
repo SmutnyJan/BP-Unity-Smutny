@@ -1598,14 +1598,14 @@ PrefabInstance:
     - target: {fileID: 1184616129309828507, guid: 0c6d004d9a5343344b86decfb8af8d9e, type: 3}
       propertyPath: 'Messages.Array.data[0]'
       value: "Nyn\xED dal\u0161\xED tvoje zbra\u0148 \u2013 zm\u011Bna ro\u010Dn\xEDho
-        obdob\xED. Sta\u010D\xED vydat hlasit\xFD zvuk a ro\u010Dn\xED obdob\xED
+        obdob\xED. Sta\u010D\xED zm\xE1\u010Dknout kl\xE1vesu Q a ro\u010Dn\xED obdob\xED
         se zm\u011Bn\xED."
       objectReference: {fileID: 0}
     - target: {fileID: 1184616129309828507, guid: 0c6d004d9a5343344b86decfb8af8d9e, type: 3}
       propertyPath: 'Messages.Array.data[1]'
       value: "Spole\u010Dn\u011B s n\xEDm se zm\u011Bn\xED i chov\xE1n\xED tv\xE9ho
         okol\xED. Kompletn\xED p\u0159ehled si zobraz\xED\u0161 zm\xE1\u010Dknut\xEDm
-        kl\xE1vesy Q."
+        kl\xE1vesy lev\xFD Shift."
       objectReference: {fileID: 0}
     - target: {fileID: 4085833992736080925, guid: 0c6d004d9a5343344b86decfb8af8d9e, type: 3}
       propertyPath: m_LocalPosition.x
@@ -4854,8 +4854,7 @@ PrefabInstance:
     - target: {fileID: 1184616129309828507, guid: 0c6d004d9a5343344b86decfb8af8d9e, type: 3}
       propertyPath: 'Messages.Array.data[2]'
       value: "A \u201EZp\u011Bt do menu\u201C t\u011B vr\xE1t\xED do hlavn\xEDho
-        menu. Nep\u0159ijde\u0161 o postup, ale na\u010Dte se tv\u016Fj stav u posledn\xEDho
-        kontroln\xEDho bodu."
+        menu a m\xE1\u0161 \u0161anci hr\xE1t zase od za\u010D\xE1tku."
       objectReference: {fileID: 0}
     - target: {fileID: 1184616129309828507, guid: 0c6d004d9a5343344b86decfb8af8d9e, type: 3}
       propertyPath: 'Messages.Array.data[3]'
